@@ -4,9 +4,9 @@ storage:
   dataRoot: data
 category: finance
 name: Sol Diagnostics
-version: "2026.11.27.2"
+version: "2026.11.28.1"
 tagline: Analyze solar farm performance and track production losses
-icon: https://raw.githubusercontent.com/LeroyZanzibar/sol-diagnostics/v2026.11.27.2/public/favicon.svg
+icon: https://raw.githubusercontent.com/LeroyZanzibar/sol-diagnostics/v2026.11.28.1/public/favicon.svg
 description: >-
   Diagnose solar farm performance using your own locally stored data. Configure
   sites, arrays, inverters, and transformers; import performance CSVs; identify
@@ -24,9 +24,12 @@ description: >-
   lookups use external services. Closing the browser can pause an unfinished
   analysis until a later request resumes it.
 releaseNotes: >-
-  Production Waterfall shows partial kWh values already supplied by the app.
-  Smaller chart labels and aligned reconciliation amounts match Monthly Charts.
-  No data migration. Back up complete app data before updating.
+  Add manual findings independently of analysis runs, with editing, dismissal,
+  estimated-loss reporting and manual provenance across summaries, timelines,
+  monthly charts and exports. Add comments and replies to manual and automatic
+  findings. Blank loss remains Unknown and explicit zero is supported.
+  Includes an additive database migration for findings, comments and retry
+  receipts. Back up complete app data before updating.
 developer: LeroyZanzibar
 website: https://github.com/LeroyZanzibar/sol-diagnostics
 dependencies: []
