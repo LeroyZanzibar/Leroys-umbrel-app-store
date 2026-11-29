@@ -4,9 +4,9 @@ storage:
   dataRoot: data
 category: finance
 name: Sol Diagnostics
-version: "2026.11.29.1"
+version: "2026.11.29.2"
 tagline: Analyze solar farm performance and track production losses
-icon: https://raw.githubusercontent.com/LeroyZanzibar/sol-diagnostics/v2026.11.29.1/public/favicon.svg
+icon: https://raw.githubusercontent.com/LeroyZanzibar/sol-diagnostics/v2026.11.29.2/public/favicon.svg
 description: >-
   Diagnose solar farm performance using your own locally stored data. Configure
   sites, arrays, inverters, and transformers; import performance CSVs; identify
@@ -24,15 +24,12 @@ description: >-
   lookups use external services. Closing the browser can pause an unfinished
   analysis until a later request resumes it.
 releaseNotes: >-
-  Run VCOM monitoring autonomously inside Sol Diagnostics, using protected app-owned
-  credentials and persistent status storage. No browser polling, Hermes status-file
-  producer or shared export mount is required. Preserve site-local hourly daylight
-  checks, conservative status decisions and confirmed Offline until positive generation.
-  Retain the globe/satellite portfolio map and existing application workflow.
-  Add five monitor tables without rewriting existing data. Configure VCOM access and
-  exact site mappings; unresolved identities remain explicit. Back up complete app
-  data, including the private VCOM key, before updating. Separate Telegram monitoring
-  remains independent and unchanged.
+  Keep site bubbles circular on desktop and touch devices, with accessible hit targets.
+  Show state/province boundaries and place labels over satellite imagery. Open with
+  no site selected and load details only after deliberate selection. Rename the visible
+  Map navigation and page title to ROC. Preserve native monitoring, site mappings,
+  saved data and independent Telegram monitoring. No schema or dependency changes.
+  Back up complete app data, including the private VCOM key, before updating.
 developer: LeroyZanzibar
 website: https://github.com/LeroyZanzibar/sol-diagnostics
 dependencies: []

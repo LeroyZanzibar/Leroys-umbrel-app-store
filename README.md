@@ -18,7 +18,7 @@ This package does not import standalone data.
 ## Sol Diagnostics
 
 - App ID: `leroys-sol-diagnostics` (keep this stable across updates).
-- Package/application version: **2026.11.29.1** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.11.29.1)).
+- Package/application version: **2026.11.29.2** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.11.29.2)).
 - Source: https://github.com/LeroyZanzibar/sol-diagnostics
 - Image: `ghcr.io/leroyzanzibar/sol-diagnostics`
 - Browser launch port: **3090** through Umbrel's app proxy (internal server port 3080).
@@ -43,7 +43,15 @@ filesystem, a limited `/tmp`, dropped Linux capabilities, and `no-new-privileges
 The upstream linter's security-option warning is intentional: that option **reduces**
 privileges rather than granting host access.
 
-### Release 2026.11.29.1
+### Release 2026.11.29.2
+
+- Keep site bubbles circular on desktop and touch devices while retaining accessible click/touch targets and keyboard focus.
+- Show state/province boundaries and place labels above satellite imagery.
+- Open with no selected site; load details only after deliberate selection. Rename the visible Map menu and page title to **ROC** without changing stored view identifiers or APIs.
+- Pin two-platform index `sha256:94948cf9e4509e8c4bf76be40b69b0ffa77520296a9aeee51992507a48b77647` from source `f2e8118bdb9a6a57f86d1bb0362892aca4cf5b21`.
+- No backend, schema or dependency changes. Native monitoring and separate Telegram updates remain independent and unchanged. Back up complete app data, including the private VCOM key, before updating.
+
+### Previous release 2026.11.29.1
 
 - Run VCOM monitoring inside the application server, independent of an open browser or Hermes status-file exports. Use protected app-owned credentials and exact system mappings; unresolved identities are not guessed.
 - Preserve site-local hourly daylight checks, bounded fresh evidence, explicit Online/Offline/Unknown/Not monitored states, and confirmed Offline until a valid positive check. Keep actual check, evidence and attempt timestamps distinct.
