@@ -18,7 +18,7 @@ This package does not import standalone data.
 ## Sol Diagnostics
 
 - App ID: `leroys-sol-diagnostics` (keep this stable across updates).
-- Package/application version: **2026.11.23.1** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.11.23.1)).
+- Package/application version: **2026.11.28.2** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.11.28.2)).
 - Source: https://github.com/LeroyZanzibar/sol-diagnostics
 - Image: `ghcr.io/leroyzanzibar/sol-diagnostics`
 - Browser launch port: **3090** through Umbrel's app proxy (internal server port 3080).
@@ -43,7 +43,15 @@ filesystem, a limited `/tmp`, dropped Linux capabilities, and `no-new-privileges
 The upstream linter's security-option warning is intentional: that option **reduces**
 privileges rather than granting host access.
 
-### Release 2026.11.23.1
+### Release 2026.11.28.2
+
+- Add continuous globe/satellite portfolio mapping, all configured sites and administrative filters, understated labels and independent saved site/model panels.
+- Preserve the existing application menu/theme and display saved AC/DC capacities and DC/AC ratio.
+- Read external monitoring through a bounded authenticated adapter; preserve actual status/check/evidence/attempt timestamps. Configure a dedicated read-only export-directory mount separately; do not mount credentials or raw acquisition data. Missing monitoring is explicitly unavailable/Unknown.
+- Pin the tested two-platform image from source `577249381e01e0aae3227765c9e119435a563491`; tag CI `46225082352` passed 1,173 tests, native AMD64/ARM64 persistence checks and anonymous image downloads.
+- No schema migration or dependency changes. Back up complete app data before updating; this store entry does not perform installation or activate a monitoring feed.
+
+### Previous release 2026.11.23.1
 
 - Add **Visuals → Charts** with compact date/metric controls, quick presets,
   inclusive monthly ranges, line/bar/table views and matching-month year comparisons.
