@@ -18,7 +18,7 @@ This package does not import standalone data.
 ## Sol Diagnostics
 
 - App ID: `leroys-sol-diagnostics` (keep this stable across updates).
-- Package/application version: **2026.11.28.2** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.11.28.2)).
+- Package/application version: **2026.11.29.1** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.11.29.1)).
 - Source: https://github.com/LeroyZanzibar/sol-diagnostics
 - Image: `ghcr.io/leroyzanzibar/sol-diagnostics`
 - Browser launch port: **3090** through Umbrel's app proxy (internal server port 3080).
@@ -43,7 +43,17 @@ filesystem, a limited `/tmp`, dropped Linux capabilities, and `no-new-privileges
 The upstream linter's security-option warning is intentional: that option **reduces**
 privileges rather than granting host access.
 
-### Release 2026.11.28.2
+### Release 2026.11.29.1
+
+- Run VCOM monitoring inside the application server, independent of an open browser or Hermes status-file exports. Use protected app-owned credentials and exact system mappings; unresolved identities are not guessed.
+- Preserve site-local hourly daylight checks, bounded fresh evidence, explicit Online/Offline/Unknown/Not monitored states, and confirmed Offline until a valid positive check. Keep actual check, evidence and attempt timestamps distinct.
+- Retain the globe/satellite portfolio map, saved capacities/electrical hierarchy and existing menu/theme. The separate Hermes monitoring cron and Telegram updates remain independent and unchanged.
+- Pin two-platform index `sha256:a3456fd72a5a053d6a1d46adf4f6cce4a1e9da96d1e0216b86e4b9ef3ec3e0b9` from source `e134fdd211946976bf007b28335d854afcd216ca`; tag CI `46269979611` passed 1,191 tests, native AMD64/ARM64 autonomous acquisition/restart/recreation/recovery checks and complete anonymous image downloads.
+- Add five monitoring tables while preserving existing data. Back up complete app data, including the private VCOM key, before updating. No new mount or dependency is needed; publication does not update the installed app or reconcile its credentials/mappings.
+
+### Previous release 2026.11.28.2
+
+The external-feed setup below describes the previous release; native monitoring in 2026.11.29.1 supersedes it.
 
 - Add continuous globe/satellite portfolio mapping, all configured sites and administrative filters, understated labels and independent saved site/model panels.
 - Preserve the existing application menu/theme and display saved AC/DC capacities and DC/AC ratio.
