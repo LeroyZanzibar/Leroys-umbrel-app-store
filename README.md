@@ -18,7 +18,7 @@ This package does not import standalone data.
 ## Sol Diagnostics
 
 - App ID: `leroys-sol-diagnostics` (keep this stable across updates).
-- Package/application version: **2026.11.29.2** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.11.29.2)).
+- Package/application version: **2026.12.01.1** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.12.01.1)).
 - Source: https://github.com/LeroyZanzibar/sol-diagnostics
 - Image: `ghcr.io/leroyzanzibar/sol-diagnostics`
 - Browser launch port: **3090** through Umbrel's app proxy (internal server port 3080).
@@ -43,7 +43,14 @@ filesystem, a limited `/tmp`, dropped Linux capabilities, and `no-new-privileges
 The upstream linter's security-option warning is intentional: that option **reduces**
 privileges rather than granting host access.
 
-### Release 2026.11.29.2
+### Release 2026.12.01.1
+
+- Refresh saved ROC status without restarting the map or triggering extra VCOM acquisition.
+- Model multiple revenue-meter branches. Store import separately; use export-only data and site-wide Expected Production for Findings, with incomplete coverage labeled.
+- Pin the verified AMD64/ARM64 index `sha256:ed806d04b9e55613995f148a25c133a11661faf617b0b012c507f244e3b07d34` from source `f226c3cf98346dc3bd5f4e9a9adb44465278212b`.
+- Preserve the existing data mount, credentials, saved analyses, and single-meter behavior. Back up complete data, including the private VCOM key, before updating.
+
+### Previous release 2026.11.29.2
 
 - Keep site bubbles circular on desktop and touch devices while retaining accessible click/touch targets and keyboard focus.
 - Show state/province boundaries and place labels above satellite imagery.

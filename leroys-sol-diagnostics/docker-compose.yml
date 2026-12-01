@@ -5,7 +5,7 @@ services:
       APP_PORT: 3080
 
   server:
-    image: ghcr.io/leroyzanzibar/sol-diagnostics:2026.11.29.2@sha256:94948cf9e4509e8c4bf76be40b69b0ffa77520296a9aeee51992507a48b77647
+    image: ghcr.io/leroyzanzibar/sol-diagnostics:2026.12.01.1@sha256:ed806d04b9e55613995f148a25c133a11661faf617b0b012c507f244e3b07d34
     user: "1000:1000"
     init: true
     restart: on-failure
