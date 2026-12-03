@@ -4,9 +4,9 @@ storage:
   dataRoot: data
 category: finance
 name: Sol Diagnostics
-version: "2026.12.01.1"
+version: "2026.12.03.1"
 tagline: Analyze solar farm performance and track production losses
-icon: https://raw.githubusercontent.com/LeroyZanzibar/sol-diagnostics/v2026.12.01.1/public/favicon.svg
+icon: https://raw.githubusercontent.com/LeroyZanzibar/sol-diagnostics/v2026.12.03.1/public/favicon.svg
 description: >-
   Diagnose solar farm performance using your own locally stored data. Configure
   sites, arrays, inverters, and transformers; import performance CSVs; identify
@@ -24,11 +24,13 @@ description: >-
   lookups use external services. Closing the browser can pause an unfinished
   analysis until a later request resumes it.
 releaseNotes: >-
-  Automatically refresh saved ROC statuses without reloading the map or running extra
-  VCOM checks. Model multiple utility interconnections with separate export and import
-  readings. Use export only for Findings; compare complete coverage with site-wide
-  Expected Production. Preserve existing readings, analyses, and single-meter behavior.
-  No SQL schema or dependency changes. Back up complete app data before updating.
+  Automatically resolve site-local timezones from saved precise coordinates. Use the
+  site calendar for new offset-free imports and calculations, and display existing
+  Findings, summaries, timelines, charts, maintenance, review dates, and exports locally.
+  Preserve explicit timestamp instants and historical UTC analysis methodology and
+  review history. ZIP-only locations request exact coordinates rather than guessing.
+  Adds a derived timezone cache; no automatic reanalysis or reimport. Back up complete
+  app data and credentials before updating.
 developer: LeroyZanzibar
 website: https://github.com/LeroyZanzibar/sol-diagnostics
 dependencies: []
