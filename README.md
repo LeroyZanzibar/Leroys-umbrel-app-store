@@ -18,7 +18,7 @@ This package does not import standalone data.
 ## Sol Diagnostics
 
 - App ID: `leroys-sol-diagnostics` (keep this stable across updates).
-- Package/application version: **2026.12.01.1** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.12.01.1)).
+- Package/application version: **2026.12.04.1** ([release notes](https://github.com/LeroyZanzibar/sol-diagnostics/releases/tag/v2026.12.04.1)).
 - Source: https://github.com/LeroyZanzibar/sol-diagnostics
 - Image: `ghcr.io/leroyzanzibar/sol-diagnostics`
 - Browser launch port: **3090** through Umbrel's app proxy (internal server port 3080).
@@ -43,7 +43,14 @@ filesystem, a limited `/tmp`, dropped Linux capabilities, and `no-new-privileges
 The upstream linter's security-option warning is intentional: that option **reduces**
 privileges rather than granting host access.
 
-### Release 2026.12.01.1
+### Release 2026.12.04.1
+
+- Retain known loss subtotals in mixed summaries, with a **Partial** label and distinct unknown-finding count. Keep all-unknown groups **Unknown** and known zero numeric.
+- Align monthly/quarterly/annual summary sorting, filters, totals, and XLSX exports with the displayed known subtotal.
+- Pin the verified AMD64/ARM64 index `sha256:88e8a0b7be9c3975f471e856d80bb6ff4016f76ea3ee509ba22aa4aac2cd1d4b` from source `c298ac59521c70d06bbebe4bcc84f46bb253961b`.
+- Presentation only: loss calculations, capacity checks, backend, schemas, dependencies, and saved data are unchanged. No reanalysis is required. Back up the complete app data and private credential key before updating.
+
+### Previous release 2026.12.01.1
 
 - Refresh saved ROC status without restarting the map or triggering extra VCOM acquisition.
 - Model multiple revenue-meter branches. Store import separately; use export-only data and site-wide Expected Production for Findings, with incomplete coverage labeled.
