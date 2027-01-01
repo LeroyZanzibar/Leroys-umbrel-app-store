@@ -1,0 +1,35 @@
+manifestVersion: 1
+id: leroys-sam
+storage:
+  dataRoot: data
+category: finance
+name: SAM
+version: "2026.7.3-1"
+tagline: Model solar production and project economics
+icon: https://raw.githubusercontent.com/LeroyZanzibar/sam-umbrel/v2026.7.3-1/icon.svg
+description: >-
+  Use the System Advisor Model desktop in your browser to simulate renewable energy production and compare project economics. This is an unofficial, single-user package. Anyone with desktop access can see the same session and all project files.
+
+
+  First launch downloads SAM directly from NLR and checks the installer. Allow a few minutes. Keep Umbrel login enabled. Sign in as sam with the app password shown in Umbrel, then follow SAM’s free registration prompts. Use a trusted network or an encrypted connection. Do not expose the app to the internet.
+
+
+  Save work in Home → Projects. Transfer projects through Umbrel Files → Apps → SAM → data → home → Projects. Closing the browser leaves the session running. Save before restarting or updating. Back up data/home before uninstalling.
+
+
+  Recommended for x86-64 machines. ARM64 uses emulation and can be considerably slower.
+releaseNotes: >-
+  First community package for SAM 2026.7.3. Includes an authenticated browser desktop, checksum-verified first-run download, and persistent project and settings folders.
+developer: LeroyZanzibar
+website: https://sam.nlr.gov/
+dependencies: []
+repo: https://github.com/LeroyZanzibar/sam-umbrel
+support: https://github.com/LeroyZanzibar/sam-umbrel/issues
+port: 32178
+gallery: []
+path: ""
+defaultUsername: sam
+defaultPassword: ""
+deterministicPassword: true
+submitter: LeroyZanzibar
+submission: https://github.com/LeroyZanzibar/Leroys-umbrel-app-store

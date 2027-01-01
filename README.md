@@ -8,7 +8,18 @@ This is an independent community store, not an official Umbrel app-store endorse
 1. Open **App Store** on your Umbrel.
 2. Open **⋯ → Community App Stores**.
 3. Add `https://github.com/LeroyZanzibar/Leroys-umbrel-app-store`.
-4. Open **Leroy's App Store**, choose **Sol Diagnostics**, and install.
+4. Open **Leroy's App Store**, choose **SAM** or **Sol Diagnostics**, and install.
+
+## SAM · System Advisor Model
+
+[Browser desktop and source](https://github.com/LeroyZanzibar/sam-umbrel) · port **32178**.
+The first launch downloads SAM directly from NLR. Keep Umbrel login enabled and
+use `sam` plus the generated app password. Complete SAM registration in the desktop.
+Only share with trusted users: all connections use the same desktop and files.
+Save in **Home → Projects** and back up `data/home`. AMD64 is recommended;
+ARM64 uses emulation. This independent community package is not an official NLR release.
+
+## Sol Diagnostics installation
 
 No terminal, GitHub account, or registry credentials are required to pull the public image.
 This package opens on port **3090**; the standalone Docker edition defaults to
