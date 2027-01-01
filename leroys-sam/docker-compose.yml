@@ -1,0 +1,24 @@
+services:
+  app_proxy:
+    environment:
+      APP_HOST: leroys-sam_server_1
+      APP_PORT: 8080
+
+  server:
+    image: ghcr.io/leroyzanzibar/sam-umbrel:2026.7.3-1@sha256:f8c7fc998cd30ab7ccbdba76643ae8d233e3a7a5c4ccc1b8c846869c1ffddac2
+    user: "1000:1000"
+    init: true
+    restart: on-failure
+    stop_grace_period: 30s
+    environment:
+      DESKTOP_PASSWORD: "${APP_PASSWORD}"
+    volumes:
+      - "${APP_DATA_DIR}/data:/data"
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    read_only: true
+    shm_size: "256m"
+    tmpfs:
+      - /tmp:rw,nosuid,nodev,noexec,size=256m
